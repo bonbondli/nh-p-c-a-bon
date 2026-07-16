@@ -1,0 +1,6 @@
+{
+  "name": "Toán Học AI",
+  "description": "Ứng dụng học toán thông minh với gia sư trí tuệ nhân tạo AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
